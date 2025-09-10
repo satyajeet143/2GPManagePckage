@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Show Account Record!">
+        <lightning-button label="Add Row" onclick={handleAdd}></lightning-button>
+        <lightning-datatable
+                key-field="id"
+                data={accData}
+                columns={columns}
+                onrowaction={handleRowAction}>
+        </lightning-datatable>
+    </lightning-card>
+</template>

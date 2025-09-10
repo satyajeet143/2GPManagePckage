@@ -1,0 +1,13 @@
+<aura:component implements="flexipage:availableForRecordHome,force:hasRecordId"
+                access="global">
+<p>heeekk</p>
+    <aura:attribute name="recordId" type="Id"/>
+
+    <lightning:card title="Task1">
+        <div class="slds-p-around_medium">
+            <lightning:button label="Task1" variant="brand" 
+                              onclick="{!c.handleMoveIn}"/>
+        </div>
+    </lightning:card>
+    <p>heeekk</p>
+</aura:component>
